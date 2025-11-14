@@ -31,71 +31,89 @@ export default function HomePage() {
     };
   }, []);
 
+  // Sử dụng dữ liệu từ mockCourses (khớp với CourseDetailPage và adminService)
   const popularCourses = [
     {
       id: 1,
-      title: "English for Beginners - Complete Foundation Course",
-      description: "Start your English journey with comprehensive lessons covering grammar, vocabulary, and conversation.",
-      level: "Beginner",
-      image: "https://images.pexels.com/photos/5212345/pexels-photo-5212345.jpeg?auto=compress&cs=tinysrgb&w=800",
-      instructor: "Sarah Johnson",
-      rating: 4.8,
-      studentsCount: 12500,
-      lessons: 48,
-      duration: "12 weeks",
-      price: 49,
-      badge: "HOT"
-    },
-    {
-      id: 2,
-      title: "IELTS Preparation - Speaking & Writing Mastery",
-      description: "Achieve your target IELTS score with proven strategies and practice materials.",
-      level: "Intermediate",
-      image: "https://images.pexels.com/photos/4145197/pexels-photo-4145197.jpeg?auto=compress&cs=tinysrgb&w=800",
-      instructor: "Dr. Michael Chen",
-      rating: 4.9,
-      studentsCount: 8900,
-      lessons: 36,
-      duration: "10 weeks",
-      price: 89,
-      originalPrice: 129,
-      badge: "BESTSELLER"
-    },
-    {
-      id: 3,
-      title: "Business English for Professionals",
-      description: "Master workplace communication, presentations, and professional correspondence.",
+      title: "Business English for Professionals - Complete Course",
+      description: "Khóa học tiếng Anh thương mại chuyên nghiệp toàn diện, phù hợp cho người đi làm",
       level: "Advanced",
       image: "https://images.pexels.com/photos/3184292/pexels-photo-3184292.jpeg?auto=compress&cs=tinysrgb&w=800",
       instructor: "Emma Williams",
-      rating: 4.7,
+      rating: 5,
       studentsCount: 6200,
       lessons: 32,
-      duration: "8 weeks",
-      price: 79
+      duration: "8 tuần",
+      price: 790000,
+      originalPrice: 1290000,
+      badge: "BESTSELLER"
+    },
+    {
+      id: 2,
+      title: "IELTS Preparation - Advanced Level",
+      description: "Khóa học luyện thi IELTS trình độ nâng cao với chiến lược và bài tập thực hành",
+      level: "Advanced",
+      image: "https://images.pexels.com/photos/8532616/pexels-photo-8532616.jpeg?auto=compress&cs=tinysrgb&w=800",
+      instructor: "Dr. Michael Chen",
+      rating: 5,
+      studentsCount: 8900,
+      lessons: 36,
+      duration: "10 tuần",
+      price: 1290000,
+      originalPrice: 1790000,
+      badge: "HOT"
+    },
+    {
+      id: 3,
+      title: "TOEIC Mastery - 900+ Points",
+      description: "Khóa học luyện thi TOEIC đạt điểm 900+ với phương pháp học hiệu quả và bài test thực tế",
+      level: "Intermediate",
+      image: "https://images.pexels.com/photos/5905857/pexels-photo-5905857.jpeg?auto=compress&cs=tinysrgb&w=800",
+      instructor: "David Kim",
+      rating: 4,
+      studentsCount: 7800,
+      lessons: 42,
+      duration: "10 tuần",
+      price: 990000,
+      originalPrice: 1490000
     },
     {
       id: 4,
-      title: "Conversational English - Speak with Confidence",
-      description: "Improve your speaking fluency through interactive lessons and real-life scenarios.",
+      title: "Conversational English - Daily Life",
+      description: "Khóa học tiếng Anh giao tiếp hàng ngày với các tình huống thực tế",
       level: "Intermediate",
       image: "https://images.pexels.com/photos/5212700/pexels-photo-5212700.jpeg?auto=compress&cs=tinysrgb&w=800",
       instructor: "James Brown",
-      rating: 4.8,
+      rating: 5,
       studentsCount: 10300,
       lessons: 40,
-      duration: "10 weeks",
-      price: 59,
+      duration: "10 tuần",
+      price: 590000,
+      originalPrice: 890000,
       badge: "NEW"
+    },
+    {
+      id: 5,
+      title: "English Grammar Masterclass",
+      description: "Khóa học ngữ pháp tiếng Anh toàn diện từ cơ bản đến nâng cao",
+      level: "All Levels",
+      image: "https://images.pexels.com/photos/6238050/pexels-photo-6238050.jpeg?auto=compress&cs=tinysrgb&w=800",
+      instructor: "Lisa Anderson",
+      rating: 4,
+      studentsCount: 9500,
+      lessons: 55,
+      duration: "14 tuần",
+      price: 690000,
+      originalPrice: 990000
     }
   ];
 
   const courseCategories = [
     {
       id: 1,
-      title: "General English",
-      subtitle: "Build a strong foundation",
-      description: "Comprehensive courses for all proficiency levels",
+      title: "Tiếng Anh Tổng Quát",
+      subtitle: "Xây dựng nền tảng vững chắc",
+      description: "Khóa học toàn diện cho mọi trình độ",
       icon: "📚",
       image: "https://images.pexels.com/photos/5212324/pexels-photo-5212324.jpeg?auto=compress&cs=tinysrgb&w=800",
       link: "/courses?category=general-english",
@@ -103,29 +121,29 @@ export default function HomePage() {
     },
     {
       id: 2,
-      title: "Speaking & Listening",
-      subtitle: "Communicate effectively",
-      description: "Practice conversations with native speakers",
+      title: "Giao Tiếp & Nghe",
+      subtitle: "Giao tiếp hiệu quả",
+      description: "Luyện tập hội thoại với giáo viên bản ngữ",
       icon: "🎤",
-      image: "https://images.pexels.com/photos/3184338/pexels-photo-3184338.jpeg?auto=compress&cs=tinysrgb&w=800",
+      image: "https://images.pexels.com/photos/5212700/pexels-photo-5212700.jpeg?auto=compress&cs=tinysrgb&w=800",
       link: "/courses?category=speaking-listening",
       color: "#8B5CF6"
     },
     {
       id: 3,
-      title: "IELTS Preparation",
-      subtitle: "Achieve your dream score",
-      description: "Expert guidance for all IELTS modules",
+      title: "Luyện Thi IELTS",
+      subtitle: "Đạt điểm số mơ ước",
+      description: "Hướng dẫn chuyên sâu cho tất cả các kỹ năng IELTS",
       icon: "🎯",
-      image: "https://images.pexels.com/photos/4145197/pexels-photo-4145197.jpeg?auto=compress&cs=tinysrgb&w=800",
+      image: "https://images.pexels.com/photos/8532616/pexels-photo-8532616.jpeg?auto=compress&cs=tinysrgb&w=800",
       link: "/courses?category=ielts-preparation",
       color: "#10B981"
     },
     {
       id: 4,
-      title: "TOEIC Preparation",
-      subtitle: "Excel in your exam",
-      description: "Complete TOEIC preparation program",
+      title: "Luyện Thi TOEIC",
+      subtitle: "Xuất sắc trong kỳ thi",
+      description: "Chương trình luyện thi TOEIC hoàn chỉnh",
       icon: "📝",
       image: "https://images.pexels.com/photos/5905857/pexels-photo-5905857.jpeg?auto=compress&cs=tinysrgb&w=800",
       link: "/courses?category=toeic-preparation",
@@ -133,9 +151,9 @@ export default function HomePage() {
     },
     {
       id: 5,
-      title: "Business English",
-      subtitle: "Advance your career",
-      description: "Professional communication skills",
+      title: "Tiếng Anh Thương Mại",
+      subtitle: "Thăng tiến sự nghiệp",
+      description: "Kỹ năng giao tiếp chuyên nghiệp",
       icon: "💼",
       image: "https://images.pexels.com/photos/3184292/pexels-photo-3184292.jpeg?auto=compress&cs=tinysrgb&w=800",
       link: "/courses?category=business-english",
@@ -143,9 +161,9 @@ export default function HomePage() {
     },
     {
       id: 6,
-      title: "English for Kids",
-      subtitle: "Fun and interactive",
-      description: "Engaging lessons for young learners",
+      title: "Tiếng Anh Trẻ Em",
+      subtitle: "Vui nhộn và tương tác",
+      description: "Bài học hấp dẫn dành cho trẻ em",
       icon: "🧒",
       image: "https://images.pexels.com/photos/8613089/pexels-photo-8613089.jpeg?auto=compress&cs=tinysrgb&w=800",
       link: "/courses?category=english-for-kids",
@@ -157,26 +175,26 @@ export default function HomePage() {
     {
       id: 1,
       icon: "🎯",
-      title: "Choose Your Level",
-      description: "Take our free placement test to find the perfect starting point for your learning journey."
+      title: "Chọn Trình Độ Của Bạn",
+      description: "Làm bài kiểm tra trình độ miễn phí để tìm điểm bắt đầu phù hợp cho hành trình học tập của bạn."
     },
     {
       id: 2,
       icon: "📚",
-      title: "Pick a Course & Teacher",
-      description: "Browse our extensive catalog and select courses taught by certified native speakers."
+      title: "Chọn Khóa Học & Giáo Viên",
+      description: "Duyệt danh mục khóa học phong phú và chọn các khóa học được giảng dạy bởi giáo viên bản ngữ có chứng chỉ."
     },
     {
       id: 3,
       icon: "💻",
-      title: "Learn with Interactive Lessons",
-      description: "Access engaging video lessons, quizzes, and practice exercises anytime, anywhere."
+      title: "Học Với Bài Học Tương Tác",
+      description: "Truy cập các bài học video hấp dẫn, câu đố và bài tập thực hành mọi lúc, mọi nơi."
     },
     {
       id: 4,
       icon: "🏆",
-      title: "Track Progress & Get Certified",
-      description: "Monitor your improvement and earn certificates upon course completion."
+      title: "Theo Dõi Tiến Độ & Nhận Chứng Chỉ",
+      description: "Theo dõi sự tiến bộ của bạn và nhận chứng chỉ sau khi hoàn thành khóa học."
     }
   ];
 
@@ -184,64 +202,64 @@ export default function HomePage() {
     {
       id: 1,
       icon: "👨‍🏫",
-      title: "Native & Certified Teachers",
-      description: "Learn from experienced educators with proven teaching credentials"
+      title: "Giáo Viên Bản Ngữ & Có Chứng Chỉ",
+      description: "Học từ các nhà giáo dục giàu kinh nghiệm với chứng chỉ giảng dạy được chứng nhận"
     },
     {
       id: 2,
       icon: "⏰",
-      title: "Flexible Schedule",
-      description: "Study at your own pace, whenever and wherever you want"
+      title: "Lịch Học Linh Hoạt",
+      description: "Học theo tốc độ của riêng bạn, bất cứ lúc nào và bất cứ nơi đâu bạn muốn"
     },
     {
       id: 3,
       icon: "📱",
-      title: "Mobile-Friendly Learning",
-      description: "Access courses on any device - desktop, tablet, or smartphone"
+      title: "Học Trên Mọi Thiết Bị",
+      description: "Truy cập khóa học trên mọi thiết bị - máy tính, máy tính bảng hoặc điện thoại thông minh"
     },
     {
       id: 4,
       icon: "🎯",
-      title: "Real Practice, Not Just Theory",
-      description: "Hands-on exercises and real-world conversation practice"
+      title: "Thực Hành Thực Tế, Không Chỉ Lý Thuyết",
+      description: "Bài tập thực hành và luyện tập hội thoại trong thế giới thực"
     },
     {
       id: 5,
       icon: "♾️",
-      title: "Lifetime Access",
-      description: "Once enrolled, access your courses forever with free updates"
+      title: "Truy Cập Trọn Đời",
+      description: "Một khi đã đăng ký, truy cập khóa học của bạn mãi mãi với các cập nhật miễn phí"
     },
     {
       id: 6,
       icon: "💬",
-      title: "Community Support",
-      description: "Connect with fellow learners and get help from our team"
+      title: "Hỗ Trợ Cộng Đồng",
+      description: "Kết nối với các học viên khác và nhận sự giúp đỡ từ đội ngũ của chúng tôi"
     }
   ];
 
   const testimonials = [
     {
       id: 1,
-      name: "Maria Garcia",
-      level: "Intermediate",
+      name: "Nguyễn Thị Mai",
+      level: "Trung cấp",
       avatar: "https://i.pravatar.cc/150?img=5",
-      quote: "SpeakUp Academy transformed my English! I went from struggling with basic conversations to confidently presenting at work.",
+      quote: "E-LEARNING đã thay đổi tiếng Anh của tôi! Tôi đã từ chỗ gặp khó khăn với các cuộc hội thoại cơ bản đến tự tin thuyết trình tại nơi làm việc.",
       rating: 5
     },
     {
       id: 2,
-      name: "Takeshi Yamamoto",
-      level: "Advanced",
+      name: "Trần Văn Nam",
+      level: "Nâng cao",
       avatar: "https://i.pravatar.cc/150?img=12",
-      quote: "The IELTS preparation course was incredible. I scored 8.0 overall thanks to the structured approach and expert instructors.",
+      quote: "Khóa học luyện thi IELTS thật tuyệt vời. Tôi đạt 8.0 tổng thể nhờ phương pháp có cấu trúc và các giảng viên chuyên nghiệp.",
       rating: 5
     },
     {
       id: 3,
-      name: "Sophie Martin",
-      level: "Beginner",
+      name: "Lê Thị Hoa",
+      level: "Sơ cấp",
       avatar: "https://i.pravatar.cc/150?img=9",
-      quote: "As a complete beginner, I appreciated how patient and encouraging the teachers were. Now I can have full conversations!",
+      quote: "Là người mới bắt đầu hoàn toàn, tôi đánh giá cao sự kiên nhẫn và khuyến khích của các giáo viên. Bây giờ tôi có thể có những cuộc hội thoại đầy đủ!",
       rating: 5
     }
   ];
@@ -249,50 +267,50 @@ export default function HomePage() {
   const pricingPlans = [
     {
       id: 1,
-      name: "Basic",
-      price: 29,
-      interval: "month",
-      description: "Perfect for getting started",
+      name: "Cơ Bản",
+      price: 490000,
+      interval: "tháng",
+      description: "Hoàn hảo để bắt đầu",
       features: [
-        "Access to 10 courses",
-        "Basic lesson materials",
-        "Community forum access",
-        "Mobile app access",
-        "Email support"
+        "Truy cập 10 khóa học",
+        "Tài liệu bài học cơ bản",
+        "Truy cập diễn đàn cộng đồng",
+        "Truy cập ứng dụng di động",
+        "Hỗ trợ qua email"
       ]
     },
     {
       id: 2,
-      name: "Pro",
-      price: 59,
-      interval: "month",
+      name: "Chuyên Nghiệp",
+      price: 990000,
+      interval: "tháng",
       recommended: true,
-      description: "Most popular choice",
+      description: "Lựa chọn phổ biến nhất",
       features: [
-        "Access to all courses",
-        "Advanced lesson materials",
-        "Live practice sessions (2/month)",
-        "Certificate of completion",
-        "Priority email support",
-        "Downloadable resources",
-        "Progress tracking"
+        "Truy cập tất cả khóa học",
+        "Tài liệu bài học nâng cao",
+        "Buổi luyện tập trực tiếp (2/tháng)",
+        "Chứng chỉ hoàn thành",
+        "Hỗ trợ email ưu tiên",
+        "Tài nguyên có thể tải xuống",
+        "Theo dõi tiến độ"
       ]
     },
     {
       id: 3,
-      name: "Unlimited",
-      price: 99,
-      interval: "month",
-      description: "For serious learners",
+      name: "Không Giới Hạn",
+      price: 1490000,
+      interval: "tháng",
+      description: "Dành cho người học nghiêm túc",
       features: [
-        "Unlimited course access",
-        "Premium lesson materials",
-        "Unlimited live sessions",
-        "One-on-one tutoring (4 hours/month)",
-        "All certificates",
-        "24/7 support",
-        "Career guidance",
-        "Lifetime course updates"
+        "Truy cập khóa học không giới hạn",
+        "Tài liệu bài học cao cấp",
+        "Buổi học trực tiếp không giới hạn",
+        "Gia sư một kèm một (4 giờ/tháng)",
+        "Tất cả chứng chỉ",
+        "Hỗ trợ 24/7",
+        "Hướng dẫn nghề nghiệp",
+        "Cập nhật khóa học trọn đời"
       ]
     }
   ];
@@ -313,22 +331,22 @@ export default function HomePage() {
                     <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
                     <polyline points="22 4 12 14.01 9 11.01"></polyline>
                   </svg>
-                  Trusted by 50,000+ Students Worldwide
+                  Được tin tưởng bởi 50.000+ Học viên
                 </div>
                 <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold text-gray-900 leading-tight animate-fadeInUp">
-                  Master English with
-                  <span className="text-gradient block bg-gradient-to-r from-primary via-secondary to-primary bg-clip-text text-transparent animate-shimmer bg-[length:200%_100%]"> Expert Instructors</span>
+                  Học Tiếng Anh với
+                  <span className="text-gradient block bg-gradient-to-r from-primary via-secondary to-primary bg-clip-text text-transparent animate-shimmer bg-[length:200%_100%]"> Giảng Viên Chuyên Nghiệp</span>
                 </h1>
                 <p className="text-xl text-gray-600 leading-relaxed max-w-xl animate-fadeInUp" style={{animationDelay: '0.1s'}}>
-                  Interactive online courses for beginners to advanced learners.
-                  Study anytime, anywhere with certified expert instructors.
+                  Khóa học online tương tác cho người mới bắt đầu đến trình độ nâng cao.
+                  Học mọi lúc, mọi nơi với các giảng viên chuyên nghiệp có chứng chỉ.
                 </p>
                 <div className="flex flex-wrap gap-4 animate-fadeInUp" style={{animationDelay: '0.2s'}}>
                   <button 
                     className="btn btn-primary btn-lg group shadow-glow hover:shadow-glow-lg transition-all duration-300 transform hover:scale-105"
                     onClick={() => navigate('/courses')}
                   >
-                    Browse Courses
+                    Khám Phá Khóa Học
                     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" className="transition-transform group-hover:translate-x-1">
                       <line x1="5" y1="12" x2="19" y2="12"></line>
                       <polyline points="12 5 19 12 12 19"></polyline>
@@ -338,14 +356,14 @@ export default function HomePage() {
                     className="btn btn-secondary btn-lg transform hover:scale-105 transition-all duration-300"
                     onClick={() => navigate('/free-placement-test')}
                   >
-                    Free Placement Test
+                    Kiểm Tra Trình Độ Miễn Phí
                   </button>
                 </div>
                 <div className="flex flex-wrap gap-8 pt-4 animate-fadeInUp" style={{animationDelay: '0.3s'}}>
                   {[
-                    { value: "50K+", label: "Students", sublabel: "Active learners" },
-                    { value: "500+", label: "Courses", sublabel: "Available now" },
-                    { value: "98%", label: "Success Rate", sublabel: "Student satisfaction" }
+                    { value: "50K+", label: "Học viên", sublabel: "Đang học tập" },
+                    { value: "500+", label: "Khóa học", sublabel: "Có sẵn ngay" },
+                    { value: "98%", label: "Tỷ lệ thành công", sublabel: "Hài lòng học viên" }
                   ].map((stat, idx) => (
                     <div key={idx} className="flex items-center gap-3 group">
                       <div className="w-12 h-12 rounded-xl bg-gradient-to-br from-primary/20 to-primary/5 flex items-center justify-center transform group-hover:scale-110 transition-all duration-300 shadow-soft">
@@ -378,8 +396,8 @@ export default function HomePage() {
         <section className="section bg-white fade-in-section opacity-0">
           <div className="container-modern">
             <div className="text-center mb-12 animate-fadeInUp">
-              <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-4">Explore Course Categories</h2>
-              <p className="text-lg text-gray-600 max-w-2xl mx-auto">Find the perfect course for your learning goals</p>
+              <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-4">Khám Phá Danh Mục Khóa Học</h2>
+              <p className="text-lg text-gray-600 max-w-2xl mx-auto">Tìm khóa học hoàn hảo cho mục tiêu học tập của bạn</p>
             </div>
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
               {courseCategories.map((category, idx) => (
@@ -405,7 +423,7 @@ export default function HomePage() {
                     <p className="text-sm font-medium text-primary mb-2">{category.subtitle}</p>
                     <p className="text-sm text-gray-600 mb-4">{category.description}</p>
                     <div className="flex items-center gap-2 text-primary font-semibold text-sm group-hover:gap-3 transition-all">
-                      <span>Explore courses</span>
+                      <span>Khám phá khóa học</span>
                       <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" className="transform group-hover:translate-x-2 transition-transform">
                         <line x1="5" y1="12" x2="19" y2="12"></line>
                         <polyline points="12 5 19 12 12 19"></polyline>
@@ -421,8 +439,8 @@ export default function HomePage() {
         <section className="section bg-gradient-to-b from-gray-50 to-white fade-in-section opacity-0">
           <div className="container-modern">
             <div className="text-center mb-12">
-              <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-4">Popular Courses</h2>
-              <p className="text-lg text-gray-600 max-w-2xl mx-auto">Join thousands of students in these top-rated courses</p>
+              <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-4">Khóa Học Nổi Bật</h2>
+              <p className="text-lg text-gray-600 max-w-2xl mx-auto">Tham gia cùng hàng nghìn học viên trong các khóa học được đánh giá cao nhất</p>
             </div>
             <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6 mb-12">
               {popularCourses.map((course, idx) => (
@@ -436,7 +454,7 @@ export default function HomePage() {
                 className="btn btn-primary btn-lg shadow-glow hover:shadow-glow-lg transform hover:scale-105 transition-all duration-300"
                 onClick={() => navigate('/courses')}
               >
-                View All Courses
+                Xem Tất Cả Khóa Học
               </button>
             </div>
           </div>
@@ -448,8 +466,8 @@ export default function HomePage() {
           
           <div className="container-modern relative z-10">
             <div className="text-center mb-12">
-              <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-4">How It Works</h2>
-              <p className="text-lg text-gray-600 max-w-2xl mx-auto">Start learning in 4 simple steps</p>
+              <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-4">Cách Thức Hoạt Động</h2>
+              <p className="text-lg text-gray-600 max-w-2xl mx-auto">Bắt đầu học tập trong 4 bước đơn giản</p>
             </div>
             <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
               {howItWorksSteps.map((step, index) => (
@@ -476,8 +494,8 @@ export default function HomePage() {
         <section className="section bg-gradient-to-br from-gray-50 via-white to-primary-50/30 fade-in-section opacity-0">
           <div className="container-modern">
             <div className="text-center mb-12">
-              <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-4">Why Choose E-Learning?</h2>
-              <p className="text-lg text-gray-600 max-w-2xl mx-auto">Learn with the best online learning platform</p>
+              <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-4">Tại Sao Chọn E-LEARNING?</h2>
+              <p className="text-lg text-gray-600 max-w-2xl mx-auto">Học tập với nền tảng học online tốt nhất</p>
             </div>
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
               {benefits.map((benefit, idx) => (
@@ -498,8 +516,8 @@ export default function HomePage() {
         <section className="section bg-white fade-in-section opacity-0">
           <div className="container-modern">
             <div className="text-center mb-12">
-              <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-4">Student Success Stories</h2>
-              <p className="text-lg text-gray-600 max-w-2xl mx-auto">See what our students have achieved</p>
+              <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-4">Câu Chuyện Thành Công</h2>
+              <p className="text-lg text-gray-600 max-w-2xl mx-auto">Xem những gì học viên của chúng tôi đã đạt được</p>
             </div>
             <div className="grid md:grid-cols-3 gap-6">
               {testimonials.map((testimonial, idx) => (
@@ -524,82 +542,11 @@ export default function HomePage() {
                     />
                     <div>
                       <h4 className="font-semibold text-gray-900">{testimonial.name}</h4>
-                      <p className="text-sm text-gray-500">{testimonial.level} Student</p>
+                      <p className="text-sm text-gray-500">Học viên {testimonial.level}</p>
                     </div>
                   </div>
                 </div>
               ))}
-            </div>
-          </div>
-        </section>
-
-        <section className="section bg-gradient-to-b from-gray-50 to-white fade-in-section opacity-0">
-          <div className="container-modern">
-            <div className="text-center mb-12">
-              <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-4">Choose Your Plan</h2>
-              <p className="text-lg text-gray-600 max-w-2xl mx-auto">Flexible pricing options for every learner</p>
-            </div>
-            <div className="grid md:grid-cols-3 gap-6 max-w-5xl mx-auto">
-              {pricingPlans.map((plan, idx) => (
-                <div 
-                  key={plan.id} 
-                  className={`card p-8 relative transform transition-all duration-500 hover:-translate-y-3 stagger-item ${
-                    plan.recommended 
-                      ? 'border-2 border-primary shadow-glow-lg scale-105 bg-gradient-to-br from-primary-50 to-white' 
-                      : 'shadow-soft hover:shadow-soft-lg bg-gradient-to-br from-white to-gray-50'
-                  }`}
-                  style={{animationDelay: `${idx * 0.15}s`}}
-                >
-                  {plan.recommended && (
-                    <div className="absolute -top-4 left-1/2 -translate-x-1/2 px-4 py-1 bg-gradient-to-r from-primary to-primary-dark text-white text-xs font-semibold rounded-full shadow-glow animate-pulse">
-                      Most Popular
-                    </div>
-                  )}
-                  <h3 className="text-2xl font-bold text-gray-900 mb-2">{plan.name}</h3>
-                  <p className="text-sm text-gray-600 mb-6">{plan.description}</p>
-                  <div className="mb-6">
-                    <span className="text-5xl font-bold bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent">${plan.price}</span>
-                    <span className="text-gray-600">/{plan.interval}</span>
-                  </div>
-                  <ul className="space-y-3 mb-8">
-                    {plan.features.map((feature, index) => (
-                      <li key={index} className="flex items-start gap-3 transform hover:translate-x-2 transition-transform duration-200">
-                        <svg className="w-5 h-5 text-primary flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
-                        </svg>
-                        <span className="text-sm text-gray-600">{feature}</span>
-                      </li>
-                    ))}
-                  </ul>
-                  <button 
-                    className={`w-full btn ${plan.recommended ? 'btn-primary shadow-glow' : 'btn-secondary'} btn-lg transform hover:scale-105 transition-all duration-300`}
-                    onClick={() => navigate('/register')}
-                  >
-                    Get Started
-                  </button>
-                </div>
-              ))}
-            </div>
-          </div>
-        </section>
-
-        <section className="section bg-gradient-to-br from-primary via-primary-dark to-secondary text-white relative overflow-hidden fade-in-section opacity-0">
-          <div className="absolute inset-0 bg-grid-pattern opacity-10"></div>
-          <div className="absolute top-0 right-0 w-96 h-96 bg-white/5 rounded-full blur-3xl animate-float"></div>
-          <div className="absolute bottom-0 left-0 w-96 h-96 bg-white/5 rounded-full blur-3xl animate-float" style={{animationDelay: '2s'}}></div>
-          
-          <div className="container-modern relative z-10">
-            <div className="text-center max-w-3xl mx-auto">
-              <h2 className="text-4xl md:text-5xl font-bold mb-4 animate-fadeInUp">Ready to Upgrade Your Skills?</h2>
-              <p className="text-xl text-white/90 mb-8 animate-fadeInUp" style={{animationDelay: '0.1s'}}>Join thousands of successful learners and start your journey today</p>
-              <button 
-                className="btn bg-white text-primary hover:bg-gray-100 btn-lg mb-4 shadow-2xl transform hover:scale-110 transition-all duration-300 animate-fadeInUp"
-                onClick={() => navigate('/register')}
-                style={{animationDelay: '0.2s'}}
-              >
-                Create Your Free Account
-              </button>
-              <p className="text-sm text-white/80 animate-fadeInUp" style={{animationDelay: '0.3s'}}>No credit card required • Cancel anytime • 14-day money-back guarantee</p>
             </div>
           </div>
         </section>

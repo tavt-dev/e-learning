@@ -147,9 +147,9 @@ const CourseCard = ({ course }) => {
         <div className="mb-4">
           {course.price ? (
             <div className="flex items-center gap-2">
-              <span className="text-3xl font-bold text-gray-900">{course.price}₫</span>
+              <span className="text-3xl font-bold text-gray-900">{typeof course.price === 'number' ? course.price.toLocaleString('vi-VN') : course.price}₫</span>
               {course.originalPrice && (
-                <span className="text-base text-gray-400 line-through">{course.originalPrice}₫</span>
+                <span className="text-base text-gray-400 line-through">{typeof course.originalPrice === 'number' ? course.originalPrice.toLocaleString('vi-VN') : course.originalPrice}₫</span>
               )}
             </div>
           ) : (

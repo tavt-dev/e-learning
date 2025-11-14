@@ -111,7 +111,7 @@ export const USER_ROLES = {
 export const MENU_ITEMS = [
   { id: 1, name: "Trang Chủ", link: '/home' },
   { id: 2, name: "Khóa Học", link: '/courses' },
-  { id: 3, name: "Lộ Trình Học", link: '/pricing' },
+  { id: 3, name: "Lộ Trình Học", link: '/my-learning' },
   { id: 4, name: "Bài Viết", link: '/blog' },
   { id: 5, name: "About Us", link: '/contact' }
 ];

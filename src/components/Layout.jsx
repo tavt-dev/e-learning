@@ -1,5 +1,5 @@
 import React from 'react';
-import { TopBanner, Header, Footer } from './';
+import { TopBanner, Header, Footer } from '.';
 import FloatingButtons from './FloatingButtons';
 
 const Layout = ({ children }) => {

@@ -5,7 +5,7 @@ let mockProducts = [
   {
     id: 1,
     name: 'Business English for Professionals - Complete Course',
-    image: 'https://images.pexels.com/photos/1598505/pexels-photo-1598505.jpeg?auto=compress&cs=tinysrgb&w=400',
+    image: 'https://images.pexels.com/photos/3184292/pexels-photo-3184292.jpeg?auto=compress&cs=tinysrgb&w=400',
     price: 790000,
     quantity: 999,
     category: 'Business English',
@@ -31,7 +31,7 @@ let mockProducts = [
   {
     id: 3,
     name: 'TOEIC Mastery - 900+ Points',
-    image: 'https://images.pexels.com/photos/2529148/pexels-photo-2529148.jpeg?auto=compress&cs=tinysrgb&w=400',
+    image: 'https://images.pexels.com/photos/5905857/pexels-photo-5905857.jpeg?auto=compress&cs=tinysrgb&w=400',
     price: 990000,
     quantity: 999,
     category: 'TOEIC',
@@ -44,7 +44,7 @@ let mockProducts = [
   {
     id: 4,
     name: 'Conversational English - Daily Life',
-    image: 'https://images.pexels.com/photos/7432926/pexels-photo-7432926.jpeg?auto=compress&cs=tinysrgb&w=400',
+    image: 'https://images.pexels.com/photos/5212700/pexels-photo-5212700.jpeg?auto=compress&cs=tinysrgb&w=400',
     price: 590000,
     quantity: 999,
     category: 'General English',
@@ -57,7 +57,7 @@ let mockProducts = [
   {
     id: 5,
     name: 'English Grammar Masterclass',
-    image: 'https://images.pexels.com/photos/2905238/pexels-photo-2905238.jpeg?auto=compress&cs=tinysrgb&w=400',
+    image: 'https://images.pexels.com/photos/6238050/pexels-photo-6238050.jpeg?auto=compress&cs=tinysrgb&w=400',
     price: 690000,
     quantity: 999,
     category: 'Grammar',

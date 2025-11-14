@@ -1,0 +1,506 @@
+@tailwind components;
+
+@layer components {
+  .pdp-page,
+  .course-detail-page {
+    @apply w-full min-h-screen bg-gray-50;
+  }
+
+  .pdp-breadcrumbs {
+    @apply bg-white border-b border-gray-200 py-4;
+  }
+
+  .pdp-breadcrumbs .container {
+    @apply flex items-center gap-2 flex-wrap;
+  }
+
+  .breadcrumb-link {
+    @apply text-sm text-primary cursor-pointer bg-transparent border-none p-0 font-normal transition-colors duration-300 hover:text-primary-dark hover:underline;
+  }
+
+  .breadcrumb-separator {
+    @apply text-gray-400;
+  }
+
+  .breadcrumb-active {
+    @apply text-sm text-gray-600 font-medium;
+  }
+
+  .pdp-main {
+    @apply py-10;
+  }
+
+  .pdp-layout {
+    @apply grid grid-cols-1 lg:grid-cols-2 gap-10;
+  }
+
+  .pdp-gallery {
+    @apply flex flex-col gap-4;
+  }
+
+  .gallery-main {
+    @apply relative w-full aspect-square bg-white rounded-xl overflow-hidden shadow-lg border border-gray-200;
+  }
+
+  .gallery-main img {
+    @apply w-full h-full object-cover transition-transform duration-300;
+  }
+
+  .discount-badge {
+    @apply absolute top-4 left-4 px-4 py-2 bg-red-500 text-white text-sm font-bold rounded-lg shadow-lg z-10;
+  }
+
+  .course-badge-overlay {
+    @apply absolute top-4 right-4 px-4 py-2 bg-gradient-to-r from-yellow-400 to-orange-500 text-white text-xs font-bold uppercase rounded-lg shadow-lg z-10;
+  }
+
+  .gallery-thumbs {
+    @apply grid grid-cols-5 gap-2;
+  }
+
+  .thumb-item {
+    @apply w-full aspect-square bg-white rounded-lg overflow-hidden border-2 border-gray-200 cursor-pointer transition-all duration-300 p-0 hover:border-primary hover:shadow-md;
+  }
+
+  .thumb-item.active {
+    @apply border-primary shadow-md;
+  }
+
+  .thumb-item img {
+    @apply w-full h-full object-cover;
+  }
+
+  .pdp-details,
+  .course-details {
+    @apply flex flex-col gap-5;
+  }
+
+  .product-header,
+  .course-header {
+    @apply flex items-center justify-between gap-3 flex-wrap;
+  }
+
+  .brand-label,
+  .category-label {
+    @apply px-3 py-1.5 bg-primary/10 text-primary text-xs font-bold uppercase rounded-md;
+  }
+
+  .sku-label {
+    @apply text-xs text-gray-500 font-medium;
+  }
+
+  .product-title,
+  .course-title {
+    @apply text-2xl md:text-3xl lg:text-4xl font-bold text-gray-900 leading-tight;
+  }
+
+  .course-meta-info {
+    @apply flex flex-col gap-4 pb-5 border-b border-gray-200;
+  }
+
+  .product-rating,
+  .course-rating {
+    @apply flex items-center gap-3;
+  }
+
+  .stars {
+    @apply flex gap-1;
+  }
+
+  .star {
+    @apply text-gray-300 text-lg;
+  }
+
+  .star.filled {
+    @apply text-yellow-400;
+  }
+
+  .rating-text {
+    @apply text-sm text-gray-600 font-medium;
+  }
+
+  .course-stats {
+    @apply grid grid-cols-2 sm:grid-cols-4 gap-3;
+  }
+
+  .stat-item {
+    @apply flex items-center gap-2 text-sm text-gray-700;
+  }
+
+  .stat-icon {
+    @apply text-base;
+  }
+
+  .stat-value {
+    @apply font-medium;
+  }
+
+  .instructor-info {
+    @apply flex items-center gap-2 text-sm text-gray-700;
+  }
+
+  .instructor-icon {
+    @apply text-lg;
+  }
+
+  .instructor-text strong {
+    @apply text-gray-900 font-semibold;
+  }
+
+  .price-section {
+    @apply flex flex-col gap-3 pb-5 border-b border-gray-200;
+  }
+
+  .price-main {
+    @apply flex items-baseline gap-3 flex-wrap;
+  }
+
+  .current-price {
+    @apply text-4xl font-bold text-primary;
+  }
+
+  .original-price {
+    @apply text-2xl text-gray-400 line-through;
+  }
+
+  .discount-label {
+    @apply px-3 py-1 bg-red-100 text-red-600 text-sm font-bold rounded-md;
+  }
+
+  .stock-status {
+    @apply flex items-center gap-2;
+  }
+
+  .in-stock {
+    @apply flex items-center gap-2 text-sm font-semibold text-green-600;
+  }
+
+  .in-stock svg {
+    @apply text-green-600;
+  }
+
+  .product-description,
+  .course-short-desc {
+    @apply text-base text-gray-700 leading-relaxed pb-5 border-b border-gray-200;
+  }
+
+  .action-buttons,
+  .course-actions {
+    @apply flex gap-3 pb-5 border-b border-gray-200;
+  }
+
+  .btn-buy-now,
+  .btn-enroll-now {
+    @apply flex-1 py-4 bg-primary text-white text-base font-bold uppercase tracking-wide rounded-lg border-none cursor-pointer transition-all duration-300 hover:bg-primary-dark hover:shadow-[0_8px_24px_rgba(37,99,235,0.3)] hover:-translate-y-0.5 active:translate-y-0;
+  }
+
+  .btn-add-cart,
+  .btn-add-to-cart {
+    @apply flex-1 py-4 bg-white text-primary text-base font-bold uppercase tracking-wide rounded-lg border-2 border-primary cursor-pointer transition-all duration-300 hover:bg-primary hover:text-white hover:shadow-[0_8px_24px_rgba(37,99,235,0.3)] hover:-translate-y-0.5 active:translate-y-0;
+  }
+
+  .btn-wishlist {
+    @apply flex items-center justify-center w-14 h-14 bg-white text-gray-600 border-2 border-gray-300 rounded-lg cursor-pointer transition-all duration-300 hover:border-primary hover:text-primary hover:shadow-md hover:-translate-y-0.5;
+  }
+
+  .btn-wishlist.active {
+    @apply bg-primary/5 text-primary border-primary;
+  }
+
+  .benefits-list,
+  .course-benefits {
+    @apply flex flex-col gap-4;
+  }
+
+  .benefit {
+    @apply flex items-start gap-3 p-4 bg-gray-50 rounded-lg border border-gray-200;
+  }
+
+  .benefit-icon {
+    @apply flex-shrink-0 text-primary mt-1;
+  }
+
+  .benefit-content {
+    @apply flex flex-col gap-1;
+  }
+
+  .benefit-content strong {
+    @apply text-sm font-bold text-gray-900;
+  }
+
+  .benefit-content span {
+    @apply text-xs text-gray-600;
+  }
+
+  .pdp-tabs,
+  .course-tabs {
+    @apply py-10 bg-white border-t border-gray-200;
+  }
+
+  .tabs-nav {
+    @apply flex gap-2 mb-8 overflow-x-auto pb-2 border-b-2 border-gray-200;
+  }
+
+  .tab-btn {
+    @apply px-6 py-3 bg-transparent text-gray-600 text-sm font-semibold whitespace-nowrap rounded-t-lg border-none cursor-pointer transition-all duration-300 hover:text-primary hover:bg-primary/5 relative;
+  }
+
+  .tab-btn.active {
+    @apply text-primary bg-primary/5;
+  }
+
+  .tab-btn.active::after {
+    content: '';
+    @apply absolute bottom-0 left-0 right-0 h-0.5 bg-primary;
+  }
+
+  .tabs-content {
+    @apply min-h-[400px];
+  }
+
+  .tab-panel {
+    @apply animate-[fadeIn_300ms_ease-in];
+  }
+
+  .panel-heading {
+    @apply text-2xl font-bold text-gray-900 mb-6;
+  }
+
+  .panel-subheading {
+    @apply text-xl font-bold text-gray-900 mt-8 mb-4;
+  }
+
+  .features-list,
+  .learning-objectives {
+    @apply grid grid-cols-1 md:grid-cols-2 gap-4 mb-8;
+  }
+
+  .features-list li,
+  .learning-objectives li {
+    @apply flex items-start gap-3 text-gray-700;
+  }
+
+  .features-list svg,
+  .learning-objectives svg {
+    @apply flex-shrink-0 text-primary mt-0.5;
+  }
+
+  .requirements-list {
+    @apply flex flex-col gap-3;
+  }
+
+  .requirements-list li {
+    @apply flex items-start gap-3 text-gray-700;
+  }
+
+  .requirements-list svg {
+    @apply flex-shrink-0 text-primary mt-1;
+  }
+
+  .syllabus-content {
+    @apply flex flex-col gap-6;
+  }
+
+  .syllabus-week {
+    @apply p-6 bg-gray-50 rounded-xl border border-gray-200;
+  }
+
+  .week-title {
+    @apply text-lg font-bold text-gray-900 mb-4 pb-3 border-b border-gray-300;
+  }
+
+  .week-topics {
+    @apply grid grid-cols-1 md:grid-cols-2 gap-3;
+  }
+
+  .week-topics li {
+    @apply flex items-start gap-3 text-gray-700;
+  }
+
+  .week-topics svg {
+    @apply flex-shrink-0 text-primary mt-0.5;
+  }
+
+  .specs-table {
+    @apply w-full border-collapse mb-8;
+  }
+
+  .specs-table tr {
+    @apply border-b border-gray-200;
+  }
+
+  .spec-label {
+    @apply py-4 pr-6 text-sm font-semibold text-gray-900 align-top;
+  }
+
+  .spec-value {
+    @apply py-4 text-sm text-gray-700;
+  }
+
+  .reviews-summary {
+    @apply flex items-center gap-8 p-6 bg-gray-50 rounded-xl border border-gray-200 mb-8;
+  }
+
+  .summary-score {
+    @apply flex flex-col items-center gap-2;
+  }
+
+  .score-number {
+    @apply text-5xl font-bold text-primary;
+  }
+
+  .score-stars {
+    @apply flex gap-1;
+  }
+
+  .score-count {
+    @apply text-sm text-gray-600;
+  }
+
+  .reviews-list {
+    @apply flex flex-col gap-6;
+  }
+
+  .review-item {
+    @apply p-6 bg-white rounded-xl border border-gray-200;
+  }
+
+  .review-header {
+    @apply flex items-start gap-4 mb-4;
+  }
+
+  .reviewer-avatar {
+    @apply flex items-center justify-center w-12 h-12 bg-primary text-white text-lg font-bold rounded-full;
+  }
+
+  .reviewer-details {
+    @apply flex flex-col gap-1;
+  }
+
+  .reviewer-name {
+    @apply text-sm font-bold text-gray-900;
+  }
+
+  .review-stars {
+    @apply flex gap-1;
+  }
+
+  .review-stars .star {
+    @apply text-base;
+  }
+
+  .review-text {
+    @apply text-gray-700 leading-relaxed mb-3;
+  }
+
+  .review-time {
+    @apply text-xs text-gray-500;
+  }
+
+  .lessons-list {
+    @apply flex flex-col gap-2;
+  }
+
+  .lesson-item {
+    @apply border border-gray-200 rounded-lg overflow-hidden transition-all duration-300 hover:border-primary hover:shadow-md;
+  }
+
+  .pdp-related,
+  .related-courses {
+    @apply py-10 bg-gray-50 border-t border-gray-200;
+  }
+
+  .section-title {
+    @apply text-2xl font-bold text-gray-900 mb-8;
+  }
+
+  .related-grid {
+    @apply grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6;
+  }
+
+  .related-card {
+    @apply bg-white rounded-xl overflow-hidden shadow-md border border-gray-200 cursor-pointer transition-all duration-300 hover:shadow-xl hover:-translate-y-1 hover:border-primary;
+  }
+
+  .related-image {
+    @apply relative w-full aspect-square overflow-hidden bg-gray-100;
+  }
+
+  .related-image img {
+    @apply w-full h-full object-cover transition-transform duration-500 hover:scale-110;
+  }
+
+  .related-info {
+    @apply p-4;
+  }
+
+  .related-name {
+    @apply text-sm font-semibold text-gray-900 mb-2 line-clamp-2 leading-tight;
+  }
+
+  .related-price {
+    @apply flex items-center gap-2;
+  }
+
+  .related-price span {
+    @apply text-lg font-bold text-primary;
+  }
+
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+      transform: translateY(10px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @media (max-width: 1024px) {
+    .pdp-layout {
+      @apply grid-cols-1;
+    }
+
+    .course-stats {
+      @apply grid-cols-2;
+    }
+  }
+
+  @media (max-width: 768px) {
+    .product-title,
+    .course-title {
+      @apply text-xl;
+    }
+
+    .current-price {
+      @apply text-3xl;
+    }
+
+    .original-price {
+      @apply text-xl;
+    }
+
+    .action-buttons,
+    .course-actions {
+      @apply flex-col;
+    }
+
+    .features-list,
+    .learning-objectives {
+      @apply grid-cols-1;
+    }
+
+    .week-topics {
+      @apply grid-cols-1;
+    }
+
+    .related-grid {
+      @apply grid-cols-1 sm:grid-cols-2;
+    }
+
+    .tabs-nav {
+      @apply flex-nowrap;
+    }
+  }
+}
